@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "333146038462",
+    "project_id": "flow-wallet-garcilazo",
+    "storage_bucket": "flow-wallet-garcilazo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333146038462:android:eef220d5199e8003a9beef",
+        "android_client_info": {
+          "package_name": "com.example.flow_wallet_garcilazo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "333146038462-6lcc09c9aulnh2q426g0ov06c4cu4l2t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flow_wallet_garcilazo",
+            "certificate_hash": "f5c7aa4dbff34e60016faacfba11b10bde18b951"
+          }
+        },
+        {
+          "client_id": "333146038462-nkukrmghqu3tgets8mhsn58a14m5okqf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFvBdOO2-Oqap6ThLDqy5uCox7WfiIgUs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "333146038462-nkukrmghqu3tgets8mhsn58a14m5okqf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
